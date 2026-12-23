@@ -3,7 +3,7 @@ build
 coverage
 
 # rcs
-.eslintrc.js
+eslint.config.mjs
 
 package.json
 
