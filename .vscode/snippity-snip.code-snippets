@@ -34,7 +34,7 @@
       "export default ${1:${TM_FILENAME_BASE}};",
       "",
     ],
-    "description": "Use this for the actual component file e.g. <ComponentName>/<ComponentName>.tsx"
+    "description": "Use this for the actual component file e.g. <ComponentName>/<ComponentName>.tsx",
   },
   "React Native Styles File": {
     "scope": "css",
@@ -50,7 +50,7 @@
       "}",
       "",
     ],
-    "description": "Use this for the <ComponentName>/styles.css file"
+    "description": "Use this for the <ComponentName>/styles.css file",
   },
   "React Native Component Test": {
     "scope": "typescriptreact",
@@ -65,15 +65,15 @@
       "});",
       "",
     ],
-    "description": "Use this for the actual component file e.g. <ComponentName>/<ComponentName>.tsx"
+    "description": "Use this for the actual component file e.g. <ComponentName>/<ComponentName>.tsx",
   },
   "React Native Component Index": {
     "scope": "typescript",
     "prefix": "react-index",
     "body": [
       "export {default} from './${TM_DIRECTORY/^.+[\\/\\\\]+(.*)$/$1/}';",
-      ""
+      "",
     ],
-    "description": "Use this for the <ComponentName>/index.js file, so the component can be imported like `import ComponentName from \"components/ComponentName\"`"
-  }
+    "description": "Use this for the <ComponentName>/index.js file, so the component can be imported like `import ComponentName from \"components/ComponentName\"`",
+  },
 }
